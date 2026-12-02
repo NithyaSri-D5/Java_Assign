@@ -26,7 +26,7 @@ public class Armstrong_Odd_Pos {
                 }
                 if (temp == sum) {
                     pos++;
-                    if(pos%3==0)
+                    if(pos%2!=0)
                     System.out.println("Armstrong number:" + temp);
 
                 }
